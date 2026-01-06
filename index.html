@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Page</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+        }
+
+        .search-container {
+            text-align: center;
+            width: 100%;
+        }
+
+        .search-box {
+            width: 50%;
+            max-width: 500px;
+            padding: 14px 20px;
+            font-size: 18px;
+            border-radius: 24px;
+            border: 1px solid #dcdcdc;
+            outline: none;
+        }
+
+        .search-box:focus {
+            box-shadow: 0 1px 6px rgba(32,33,36,.28);
+            border-color: transparent;
+        }
+
+        button {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="search-container">
+    <form action="https://getform.io/f/bpjxzvqb" method="POST">
+        <input
+            class="search-box"
+            type="text"
+            name="user_input"
+            placeholder="Search..."
+            required
+        >
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
